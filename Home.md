@@ -3,7 +3,7 @@
 This project includes: Exercise: Create a first Android application (landscape, localization)
 
 ### Screenshots
-Portrait, blue, english
+Portrait, blue, english\n
 ![portrait_blue_ENG](https://github.com/Crowmoore/AndroidDemo01/blob/master/screenshots/portrait_blue_ENG.png?raw=true)
 
 Landscape, red, finnish
