@@ -1,8 +1,8 @@
-Welcome to the AndroidDemo01 wiki!
+# Welcome to the AndroidDemo01 wiki!
 
 This project includes: Exercise: Create a first Android application (landscape, localization)
 
-Screenshots
+### Screenshots
 Portrait, blue, english
 ![portrait_blue_ENG](https://github.com/Crowmoore/AndroidDemo01/blob/master/screenshots/portrait_blue_ENG.png?raw=true)
 
